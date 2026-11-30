@@ -85,11 +85,20 @@ class CommonHelper {
     }
 
     public async typeText(element: ChainablePromiseElement, text: string) {
-    for (const char of text) {
-        await element.addValue(char);
-        allureReporter.addStep(`LOG: character "${char}" added in input`);
+        for (const char of text) {
+            await element.addValue(char);
+            allureReporter.addStep(`LOG: character "${char}" added in input`);
+        }
+
+        
     }
-}
+
+    public async verifyElementReceivesFocusOnClick(element: ChainablePromiseElement): Promise<void> {
+        await expect(element).toBeDisplayed();
+        await element.click();
+        expect(await element.isFocused()).toBe(true);
+        allureReporter.addStep(`LOG: Element receives focus on click`);
+    }
 }
 
 export default new CommonHelper();

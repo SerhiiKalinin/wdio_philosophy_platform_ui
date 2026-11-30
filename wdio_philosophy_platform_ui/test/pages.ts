@@ -2,6 +2,7 @@
 export const pages = {
     login: '/login',
     secure: '/secure',
+    homepage: '/',
     registration: '/?register=1#registration-email-field',
     overview: '/overview',
     thoughts: '/posts',

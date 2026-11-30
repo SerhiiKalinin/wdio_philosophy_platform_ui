@@ -1,14 +1,14 @@
-import browserHelper from '../../helpers/browser.helper.js';
-import loginHelper from '../../helpers/login.helper.js';
-import commonHelper from '../../helpers/common.helper.js';
-import headerHelper from '../../helpers/header.helper.ts';
-import SearchResultsHelper from '../../helpers/search_results.helper.ts';
-import {pages} from '../../pages.js';
-import {registrationPassword} from '../../constants/registration.constants.ts';
-import {studentOverview} from '../../constants/login.constants.ts';
-import {threeCharsPhilosophers} from '../../constants/header.constants.ts'
-import SearchResultsPhilosophersPage from '../../pageobjects/search_results_philosophers.page.ts';
-import Header from '../../pageobjects/header.ts';
+import browserHelper from '../../../helpers/browser.helper.js';
+import loginHelper from '../../../helpers/login.helper.js';
+import commonHelper from '../../../helpers/common.helper.js';
+import headerHelper from '../../../helpers/header.helper.ts';
+import SearchResultsHelper from '../../../helpers/search_results.helper.ts';
+import {pages} from '../../../pages.js';
+import {registrationPassword} from '../../../constants/registration.constants.ts';
+import {studentOverview} from '../../../constants/login.constants.ts';
+import {threeCharsPhilosophers} from '../../../constants/header.constants.ts'
+import SearchResultsPhilosophersPage from '../../../pageobjects/search_results_philosophers.page.ts';
+import Header from '../../../pageobjects/header.ts';
 
 describe('Search Results Philosophers - Action Verifications - Regression', () => {
 

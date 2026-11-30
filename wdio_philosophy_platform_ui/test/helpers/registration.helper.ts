@@ -15,6 +15,14 @@ class RegistrationHelper {
         await RegistrationPage.submitButton.click();
         allureReporter.addStep(`LOG: User submitted the registration form with valid credentials`);
     }
+
+    public async submitInvalidRegistration(email: string, password: string, confirmPassword: string = password): Promise<void> {
+        await RegistrationPage.emailInput.setValue(email);
+        await RegistrationPage.passwordInput.setValue(password);
+        await RegistrationPage.passwordConfirmationInput.setValue(confirmPassword);
+        await RegistrationPage.submitButton.click();
+        allureReporter.addStep(`LOG: User submitted the registration form with invalid credentials`);
+}
 }
 
 export default new RegistrationHelper();
