@@ -6,7 +6,7 @@ import SearchResultsHelper from '../../../helpers/search_results.helper.ts';
 import {pages} from '../../../pages.js';
 import {registrationPassword} from '../../../constants/registration.constants.ts';
 import {studentOverview} from '../../../constants/login.constants.ts';
-import {threeCharsPhilosophers} from '../../../constants/header.constants.ts'
+import {threeCharsPhilosophers} from '../../../constants/header.constants.ts';
 import SearchResultsPhilosophersPage from '../../../pageobjects/search_results_philosophers.page.ts';
 import Header from '../../../pageobjects/header.ts';
 

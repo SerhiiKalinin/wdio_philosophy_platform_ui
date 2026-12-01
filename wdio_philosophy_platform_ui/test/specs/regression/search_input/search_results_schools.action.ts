@@ -6,8 +6,8 @@ import SearchResultsHelper from '../../../helpers/search_results.helper.ts';
 import {pages} from '../../../pages.js';
 import {registrationPassword} from '../../../constants/registration.constants.ts';
 import {studentOverview} from '../../../constants/login.constants.ts';
-import {schoolsListTitle} from '../../../constants/header.constants.ts'
-import {fiveCharsSchools2} from '../../../constants/header.constants.ts'
+import {schoolsListTitle} from '../../../constants/header.constants.ts';
+import {fiveCharsSchools2} from '../../../constants/header.constants.ts';
 import SearchResultsSchoolsPage from '../../../pageobjects/search_results_schools.page.ts';
 import Header from '../../../pageobjects/header.ts';
 

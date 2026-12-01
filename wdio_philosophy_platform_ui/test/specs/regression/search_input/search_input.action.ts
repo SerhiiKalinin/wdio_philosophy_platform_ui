@@ -6,16 +6,16 @@ import headerHelper from '../../../helpers/header.helper.ts';
 import {pages} from '../../../pages.js';
 import {registrationPassword} from '../../../constants/registration.constants.ts';
 import {studentOverview} from '../../../constants/login.constants.ts';
-import {twoChars} from '../../../constants/header.constants.ts'
-import {threeCharsEmpty} from '../../../constants/header.constants.ts'
-import {threeCharsPhilosophers} from '../../../constants/header.constants.ts'
-import {threeCharsSchools} from '../../../constants/header.constants.ts'
-import {philosophersListTitle} from '../../../constants/header.constants.ts'
-import {schoolsListTitle} from '../../../constants/header.constants.ts'
-import {fiveCharsPhilosophers} from '../../../constants/header.constants.ts'
-import {fiveCharsSchools} from '../../../constants/header.constants.ts'
-import {philosopherNameExact} from '../../../constants/header.constants.ts'
-import {schoolNameExact} from '../../../constants/header.constants.ts'
+import {twoChars} from '../../../constants/header.constants.ts';
+import {threeCharsEmpty} from '../../../constants/header.constants.ts';
+import {threeCharsPhilosophers} from '../../../constants/header.constants.ts';
+import {threeCharsSchools} from '../../../constants/header.constants.ts';
+import {philosophersListTitle} from '../../../constants/header.constants.ts';
+import {schoolsListTitle} from '../../../constants/header.constants.ts';
+import {fiveCharsPhilosophers} from '../../../constants/header.constants.ts';
+import {fiveCharsSchools} from '../../../constants/header.constants.ts';
+import {philosopherNameExact} from '../../../constants/header.constants.ts';
+import {schoolNameExact} from '../../../constants/header.constants.ts';
 import SchoolPage from '../../../pageobjects/school.page.ts';
 import Header from '../../../pageobjects/header.ts';
 
