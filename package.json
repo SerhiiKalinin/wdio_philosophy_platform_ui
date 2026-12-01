@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test:smoke": "node -e \"require('node:fs').rmSync('allure-results', { recursive: true, force: true })\" && wdio run ./wdio.conf.ts --spec ./wdio_philosophy_platform_ui/test/specs/smoke.ts && allure generate allure-results --clean -o allure-report",
-    "test:regression": "node -e \"require('node:fs').rmSync('allure-results', { recursive: true, force: true })\" && wdio run ./wdio.conf.ts --spec \"./wdio_philosophy_platform_ui/test/specs/regression/**/*.ts\" && allure generate allure-results --clean -o allure-report",
-    "test:regressionWork": "node -e \"require('node:fs').rmSync('allure-results', { recursive: true, force: true })\" && wdio run ./wdio.conf.ts --spec \"./wdio_philosophy_platform_ui/test/specs/regression/search_results_schools.action.ts\" && allure generate allure-results --clean -o allure-report",
+    "test:regression": "node -e \"require('node:fs').rmSync('allure-results', { recursive: true, force: true })\" && wdio run ./wdio.conf.ts --spec \"./wdio_philosophy_platform_ui/test/specs/regression/**/**/*.ts\" && allure generate allure-results --clean -o allure-report",
+    "test:regressionWork": "node -e \"require('node:fs').rmSync('allure-results', { recursive: true, force: true })\" && wdio run ./wdio.conf.ts --spec \"./wdio_philosophy_platform_ui/test/specs/regression/home_registration/home_registration_expanded.action.ts\" && allure generate allure-results --clean -o allure-report",
     "report:open": "allure generate allure-results --clean -o allure-report && allure open allure-report"
   },
   "keywords": [],

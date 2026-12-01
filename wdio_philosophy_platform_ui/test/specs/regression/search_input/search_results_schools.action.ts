@@ -1,15 +1,15 @@
-import browserHelper from '../../helpers/browser.helper.js';
-import loginHelper from '../../helpers/login.helper.js';
-import commonHelper from '../../helpers/common.helper.js';
-import headerHelper from '../../helpers/header.helper.ts';
-import SearchResultsHelper from '../../helpers/search_results.helper.ts';
-import {pages} from '../../pages.js';
-import {registrationPassword} from '../../constants/registration.constants.ts';
-import {studentOverview} from '../../constants/login.constants.ts';
-import {schoolsListTitle} from '../../constants/header.constants.ts'
-import {fiveCharsSchools2} from '../../constants/header.constants.ts'
-import SearchResultsSchoolsPage from '../../pageobjects/search_results_schools.page.ts';
-import Header from '../../pageobjects/header.ts';
+import browserHelper from '../../../helpers/browser.helper.js';
+import loginHelper from '../../../helpers/login.helper.js';
+import commonHelper from '../../../helpers/common.helper.js';
+import headerHelper from '../../../helpers/header.helper.ts';
+import SearchResultsHelper from '../../../helpers/search_results.helper.ts';
+import {pages} from '../../../pages.js';
+import {registrationPassword} from '../../../constants/registration.constants.ts';
+import {studentOverview} from '../../../constants/login.constants.ts';
+import {schoolsListTitle} from '../../../constants/header.constants.ts';
+import {fiveCharsSchools2} from '../../../constants/header.constants.ts';
+import SearchResultsSchoolsPage from '../../../pageobjects/search_results_schools.page.ts';
+import Header from '../../../pageobjects/header.ts';
 
 describe('Search Results Schools - Action Verifications - Regression', () => {
 
