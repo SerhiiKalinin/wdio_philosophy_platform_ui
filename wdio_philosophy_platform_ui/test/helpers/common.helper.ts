@@ -3,7 +3,7 @@ import type { ChainablePromiseElement } from 'webdriverio';
 import allureReporter from '@wdio/allure-reporter';
 
 class CommonHelper {
-    /** Check whether an element is displayed. */
+
     public async verifyDisplayed(element: ChainablePromiseElement, expectedDisplayed = true): Promise<void> {
         if (expectedDisplayed) {
             await expect(element).toBeDisplayed();
@@ -14,21 +14,11 @@ class CommonHelper {
         }
     }
 
-    /** Wait for a control to display, then click it. */
     public async clickDisplayedButton(button: ChainablePromiseElement): Promise<void> {
         await expect(button).toBeDisplayed();
         await button.click();
         allureReporter.addStep(`LOG: Element was clicked`);
     }
-
-    /** Wait for a control, click it, and verify navigation to the expected URL. */
-    // public async clickAndVerifyRedirect(button: ChainablePromiseElement, url: string): Promise<void> {
-    //     await expect(button).toBeDisplayed();
-    //     await button.click();
-    //     allureReporter.addStep(`LOG: Element was clicked`);
-    //     await expect(browser).toHaveUrl(expect.stringContaining(url));
-    //     allureReporter.addStep(`LOG: User redirected to '${url}' page`);
-    // }
 
     public async clickAndVerifyRedirect(button: ChainablePromiseElement, urls: string | string[]): Promise<void> {
         await expect(button).toBeDisplayed();
@@ -56,6 +46,13 @@ class CommonHelper {
         allureReporter.addStep(`LOG: Element is displayed`);
         await expect(element).toHaveValue(value);
         allureReporter.addStep(`LOG: Element has value='${value}'`);
+    }
+
+    public async verifyElementHasAttribute(element: ChainablePromiseElement, attribute: string, value: string): Promise<void> {
+        await expect(element).toBeDisplayed();
+        allureReporter.addStep(`LOG: Element is displayed`);
+        await expect(element).toHaveAttribute(attribute, value);
+        allureReporter.addStep(`LOG: Element has attribute '${attribute}' with value='${value}'`);
     }
 
     public async verifyElementHasText(element: ChainablePromiseElement, text: string): Promise<void> {

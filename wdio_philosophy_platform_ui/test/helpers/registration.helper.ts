@@ -22,7 +22,16 @@ class RegistrationHelper {
         await RegistrationPage.passwordConfirmationInput.setValue(confirmPassword);
         await RegistrationPage.submitButton.click();
         allureReporter.addStep(`LOG: User submitted the registration form with invalid credentials`);
-}
+    }
+
+    public async togglePasswordVisibility(button: ChainablePromiseElement, visible: boolean): Promise<void> {
+        await expect(button).toBeDisplayed();
+        allureReporter.addStep(`LOG: Password toggle button is displayed`);
+        await expect(button).toHaveAttribute('aria-pressed', visible ? 'false' : 'true');
+        await button.click();
+        await expect(button).toHaveAttribute('aria-pressed', visible ? 'true' : 'false');
+        allureReporter.addStep(`LOG: Password visibility is ${visible ? 'enabled' : 'disabled'}`);
+    }
 }
 
 export default new RegistrationHelper();

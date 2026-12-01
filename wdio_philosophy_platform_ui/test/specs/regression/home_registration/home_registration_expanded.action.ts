@@ -62,5 +62,56 @@ describe('Guest Home Registration Form Expanded - Visual Verifications - Regress
         await registrationHelper.submitInvalidRegistration(studentEmail, registrationPassword, shortPassword);
         await commonHelper.verifyElementHasText(registrationPage.confirmPasswordWarning, passwordMismatchWarning);
     });
+
+    it('The guest can enter a valid email address in the email input field.', async () => {
+        await commonHelper.typeText(registrationPage.emailInput, studentEmail);
+        await commonHelper.verifyElementHasValue(registrationPage.emailInput, studentEmail);
+    });
+
+    it('The guest can enter a valid password in the password input field.', async () => {
+        await commonHelper.typeText(registrationPage.passwordInput, registrationPassword);
+        await commonHelper.verifyElementHasValue(registrationPage.passwordInput, registrationPassword);
+    });
+
+    it('The guest can enter a valid password confirmation in the password confirmation input field.', async () => {
+        await commonHelper.typeText(registrationPage.passwordConfirmationInput, registrationPassword);
+        await commonHelper.verifyElementHasValue(registrationPage.passwordConfirmationInput, registrationPassword);
+    });
+
+    it('The value added as password is masked by default in the password input field.', async () => {
+        await commonHelper.typeText(registrationPage.passwordInput, registrationPassword);
+        await commonHelper.verifyElementHasAttribute(registrationPage.passwordInput, 'type', 'password');
+    });
+
+    it('The value added as password confirmation is masked by default in the password confirmation input field.', async () => {
+        await commonHelper.typeText(registrationPage.passwordConfirmationInput, registrationPassword);
+        await commonHelper.verifyElementHasAttribute(registrationPage.passwordConfirmationInput, 'type', 'password');
+    });
+
+    it('Clicking the “Show password” toggle displays the password in plain text.', async () => {
+        await commonHelper.typeText(registrationPage.passwordInput, registrationPassword);
+        await registrationHelper.togglePasswordVisibility(registrationPage.showPasswordToggle, true);
+        await commonHelper.verifyElementHasAttribute(registrationPage.passwordInput, 'type', 'text');
+    });
+
+    it('Clicking the “Show password” toggle displays the password confirmation in plain text.', async () => {
+        await commonHelper.typeText(registrationPage.passwordConfirmationInput, registrationPassword);
+        await registrationHelper.togglePasswordVisibility(registrationPage.showConfirmPasswordToggle, true);
+        await commonHelper.verifyElementHasAttribute(registrationPage.passwordConfirmationInput, 'type', 'text');
+    });
+
+    it('Clicking the ‘Hide password’ toggle masks the password in the password input field.', async () => {
+        await commonHelper.typeText(registrationPage.passwordInput, registrationPassword);
+        await registrationHelper.togglePasswordVisibility(registrationPage.showPasswordToggle, true);
+        await registrationHelper.togglePasswordVisibility(registrationPage.showPasswordToggle, false);
+        await commonHelper.verifyElementHasAttribute(registrationPage.passwordInput, 'type', 'password');
+    });
+
+    it('Clicking the ‘Hide password’ toggle masks the password confirmation in the password confirmation input field.', async () => {
+        await commonHelper.typeText(registrationPage.passwordConfirmationInput, registrationPassword);
+        await registrationHelper.togglePasswordVisibility(registrationPage.showConfirmPasswordToggle, true);
+        await registrationHelper.togglePasswordVisibility(registrationPage.showConfirmPasswordToggle, false);
+        await commonHelper.verifyElementHasAttribute(registrationPage.passwordConfirmationInput, 'type', 'password');
+    });
 });
 

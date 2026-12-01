@@ -41,7 +41,7 @@ describe('Guest Home Registration - Visual Verifications - Regression', () => {
         await commonHelper.verifyElementHasText(registrationPage.registrationInputMessage, registrationInputMessage);
     });
 
-    it('Password input filed is not displayed.', async () => {
+    it('Password input field is not displayed.', async () => {
         await commonHelper.verifyDisplayed(registrationPage.passwordInput, false);
     });
 

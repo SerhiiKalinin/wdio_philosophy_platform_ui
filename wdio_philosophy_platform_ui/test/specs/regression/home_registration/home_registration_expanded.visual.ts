@@ -28,7 +28,7 @@ describe('Guest Home Registration Form Expanded - Visual Verifications - Regress
         await commonHelper.verifyDisplayed(registrationPage.emailInput);
     });
 
-    it('Password input filed is displayed.', async () => {
+    it('Password input field is displayed.', async () => {
         await commonHelper.verifyDisplayed(registrationPage.passwordInput);
     });
 
