@@ -1,7 +1,5 @@
 import allureReporter from '@wdio/allure-reporter';
-import type { ChainablePromiseElement } from 'webdriverio';
 import type { ChainablePromiseArray } from 'webdriverio';
-import commonHelper from '../helpers/common.helper.js';
 
 class SearchResultsHelper {
 

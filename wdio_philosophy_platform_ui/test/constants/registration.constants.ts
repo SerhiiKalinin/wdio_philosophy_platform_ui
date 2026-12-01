@@ -21,5 +21,5 @@ export const loginPrompt = smokeStudentCredentials.loginPrompt;
 export const shortPasswordWarning = smokeStudentCredentials.shortPasswordWarning;
 export const emptyPasswordWarning = smokeStudentCredentials.emptyPasswordWarning;
 export const wrongEmail = smokeStudentCredentials.wrongEmail;
-export const emptyConfirmationPassword = smokeStudentCredentials.emptyConfirmationPassword
-export const passwordMismatchWarning = smokeStudentCredentials.passwordMismatchWarning
+export const emptyConfirmationPassword = smokeStudentCredentials.emptyConfirmationPassword;
+export const passwordMismatchWarning = smokeStudentCredentials.passwordMismatchWarning;
